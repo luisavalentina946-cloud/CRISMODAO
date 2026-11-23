@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-11-20 04:37:58.582506900 UTC
+// 2026-11-23 23:56:13.281062100 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: rendersystemdx11.dll
